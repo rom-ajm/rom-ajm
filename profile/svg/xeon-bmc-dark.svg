@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="120" viewBox="0 0 410 120">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+</style>
+<defs>
+  <clipPath id="c-xeon-bmc"><rect width="410" height="120" rx="14"/></clipPath>
+  <radialGradient id="g-xeon-bmc" cx="0" cy="0" r=".9"><stop offset="0" stop-color="#3fb950" stop-opacity=".16"/><stop offset="1" stop-color="#3fb950" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#c-xeon-bmc)">
+  <rect width="410" height="120" fill="#11161d"/>
+  <rect width="410" height="120" fill="url(#g-xeon-bmc)"/>
+</g>
+<rect x=".5" y=".5" width="409" height="119" rx="14" fill="none" stroke="#262d37"/>
+<rect x="20" y="20" width="48" height="48" rx="12" fill="#0b0f14" stroke="#262d37"/>
+<image href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA1MTIgNTEyIj4KICA8cmVjdCB3aWR0aD0iNTEyIiBoZWlnaHQ9IjUxMiIgcng9IjExMiIgZmlsbD0iIzBiMGMwYyIvPgogIDxnIHRyYW5zZm9ybT0idHJhbnNsYXRlKDI1NiAyNTYpIHNjYWxlKDEuMykgdHJhbnNsYXRlKC0yNTYgLTI1NikiPgogIDxnIGZpbGw9IiMyMzI0MjEiIHN0cm9rZT0iIzNlM2YzYSIgc3Ryb2tlLXdpZHRoPSI4Ij4KICAgIDxyZWN0IHg9Ijk2IiB5PSIxNDYiIHdpZHRoPSIzMjAiIGhlaWdodD0iMTAwIiByeD0iMjYiLz4KICAgIDxyZWN0IHg9Ijk2IiB5PSIyNjYiIHdpZHRoPSIzMjAiIGhlaWdodD0iMTAwIiByeD0iMjYiLz4KICA8L2c+CiAgPGcgZmlsbD0iIzU0NTM0ZCI+CiAgICA8cmVjdCB4PSIyMTQiIHk9IjE3NCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjQ0IiByeD0iOCIvPjxyZWN0IHg9IjI0NiIgeT0iMTc0IiB3aWR0aD0iMTYiIGhlaWdodD0iNDQiIHJ4PSI4Ii8+PHJlY3QgeD0iMjc4IiB5PSIxNzQiIHdpZHRoPSIxNiIgaGVpZ2h0PSI0NCIgcng9IjgiLz4KICAgIDxyZWN0IHg9IjIxNCIgeT0iMjk0IiB3aWR0aD0iMTYiIGhlaWdodD0iNDQiIHJ4PSI4Ii8+PHJlY3QgeD0iMjQ2IiB5PSIyOTQiIHdpZHRoPSIxNiIgaGVpZ2h0PSI0NCIgcng9IjgiLz48cmVjdCB4PSIyNzgiIHk9IjI5NCIgd2lkdGg9IjE2IiBoZWlnaHQ9IjQ0IiByeD0iOCIvPgogIDwvZz4KICA8ZyBmaWxsLW9wYWNpdHk9Ii4yNyI+CiAgICA8Y2lyY2xlIGN4PSIxNTIiIGN5PSIxOTYiIHI9IjM2IiBmaWxsPSIjMmE3OGQ2Ii8+PGNpcmNsZSBjeD0iMTUyIiBjeT0iMzE2IiByPSIzNiIgZmlsbD0iI2ViNjgzNCIvPgogICAgPGNpcmNsZSBjeD0iMzYwIiBjeT0iMTk2IiByPSIzMSIgZmlsbD0iIzNkZGM4NCIvPjxjaXJjbGUgY3g9IjM2MCIgY3k9IjMxNiIgcj0iMzEiIGZpbGw9IiMzZGRjODQiLz4KICA8L2c+CiAgPGNpcmNsZSBjeD0iMTUyIiBjeT0iMTk2IiByPSIyMiIgZmlsbD0iIzJhNzhkNiIvPjxjaXJjbGUgY3g9IjE1MiIgY3k9IjMxNiIgcj0iMjIiIGZpbGw9IiNlYjY4MzQiLz4KICA8Y2lyY2xlIGN4PSIzNjAiIGN5PSIxOTYiIHI9IjE3IiBmaWxsPSIjM2RkYzg0Ii8+PGNpcmNsZSBjeD0iMzYwIiBjeT0iMzE2IiByPSIxNyIgZmlsbD0iIzNkZGM4NCIvPgogIDwvZz4KPC9zdmc+Cg==" x="27" y="27" width="34" height="34" preserveAspectRatio="xMidYMid meet"/>
+<text x="84" y="40" class="sans" font-size="16" font-weight="600" fill="#e6edf3">xeon-bmc</text>
+<text x="84" y="61" class="sans" font-size="13" fill="#9198a1">phone dashboard for my dual-xeon server</text>
+<rect x="282" y="22" width="108" height="22" rx="11" fill="#3fb950" fill-opacity=".13" stroke="#3fb950" stroke-opacity=".35"/>
+<text x="336.0" y="37" text-anchor="middle" class="mono" font-size="11" fill="#3fb950">512 gb optane</text>
+<line x1="20" y1="82" x2="390" y2="82" stroke="#262d37" stroke-dasharray="2 4"/>
+<text x="20" y="104" class="mono" font-size="11" fill="#6e7681">python · ipmi · web push</text>
+</svg>

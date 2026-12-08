@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="410" height="120" viewBox="0 0 410 120">
+<style>
+  .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+  .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+</style>
+<defs>
+  <clipPath id="c-bagwork"><rect width="410" height="120" rx="14"/></clipPath>
+  <radialGradient id="g-bagwork" cx="0" cy="0" r=".9"><stop offset="0" stop-color="#0550ae" stop-opacity=".10"/><stop offset="1" stop-color="#0550ae" stop-opacity="0"/></radialGradient>
+</defs>
+<g clip-path="url(#c-bagwork)">
+  <rect width="410" height="120" fill="#fbfcfd"/>
+  <rect width="410" height="120" fill="url(#g-bagwork)"/>
+</g>
+<rect x=".5" y=".5" width="409" height="119" rx="14" fill="none" stroke="#d8dee4"/>
+<rect x="20" y="20" width="48" height="48" rx="12" fill="#ffffff" stroke="#d8dee4"/>
+<image href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iNTAxIiBoZWlnaHQ9IjQxOSIgdmlld0JveD0iMCAwIDUwMSA0MTkiIGZpbGw9Im5vbmUiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+CjxwYXRoIGQ9Ik0zMjcgMEMzNTAuMTk2IDIuMDYxNjNlLTA2IDM2OSAxOC44MDQgMzY5IDQyVjcySDQ1MUM0NzguNjE0IDcyIDUwMSA5NC4zODU4IDUwMSAxMjJWMzY5QzUwMSAzOTYuNjE0IDQ3OC42MTQgNDE5IDQ1MSA0MTlINTBDMjIuMzg1OCA0MTkgMCAzOTYuNjE0IDAgMzY5VjEyMkMwIDk0LjM4NTggMjIuMzg1OCA3MiA1MCA3MkgxMzNWNDJDMTMzIDE4LjgwNCAxNTEuODA0IDEuNjEwNjVlLTA3IDE3NSAwSDMyN1pNMTc1IDM4QzE3Mi4yMzkgMzggMTcwIDQwLjIzODYgMTcwIDQzVjcxQzE3MCA3MS4zNDI1IDE3MC4wMzUgNzEuNjc2OSAxNzAuMTAxIDcySDMzMS44OTlDMzMxLjk2NSA3MS42NzY5IDMzMiA3MS4zNDI1IDMzMiA3MVY0M0MzMzIgNDAuMjM4NiAzMjkuNzYxIDM4IDMyNyAzOEgxNzVaIiBmaWxsPSIjMDA0N0FCIi8+CjxyZWN0IHg9Ijc5IiB5PSIxNTAiIHdpZHRoPSIzNDUiIGhlaWdodD0iMzciIHJ4PSIxOC41IiBmaWxsPSJ3aGl0ZSIgZmlsbC1vcGFjaXR5PSIwLjgiLz4KPHJlY3QgeD0iNzkiIHk9IjMwMCIgd2lkdGg9IjIzNCIgaGVpZ2h0PSIzNyIgcng9IjE4LjUiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuOCIvPgo8cmVjdCB4PSIyNjAiIHk9IjIyNSIgd2lkdGg9IjE2NCIgaGVpZ2h0PSIzNyIgcng9IjE4LjUiIGZpbGw9IndoaXRlIiBmaWxsLW9wYWNpdHk9IjAuOCIvPgo8cmVjdCB4PSI3OSIgeT0iMjI1IiB3aWR0aD0iMTY2IiBoZWlnaHQ9IjM3IiByeD0iMTguNSIgZmlsbD0id2hpdGUiIGZpbGwtb3BhY2l0eT0iMC44Ii8+Cjwvc3ZnPgo=" x="27" y="27" width="34" height="34" preserveAspectRatio="xMidYMid meet"/>
+<text x="84" y="40" class="sans" font-size="16" font-weight="600" fill="#1f2328">bagwork</text>
+<text x="84" y="61" class="sans" font-size="13" fill="#59636e">ai resume tailoring platform</text>
+<rect x="302" y="22" width="88" height="22" rx="11" fill="#0550ae" fill-opacity=".13" stroke="#0550ae" stroke-opacity=".35"/>
+<text x="346.0" y="37" text-anchor="middle" class="mono" font-size="11" fill="#0550ae">750+ users</text>
+<line x1="20" y1="82" x2="390" y2="82" stroke="#d8dee4" stroke-dasharray="2 4"/>
+<text x="20" y="104" class="mono" font-size="11" fill="#818b98">next.js · aws · pgvector</text>
+</svg>
